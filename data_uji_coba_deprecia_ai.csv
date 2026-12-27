@@ -1,0 +1,9 @@
+Nama_Aset,Kategori,Harga_Perolehan,Nilai_Residu,Umur_Ekonomis,Tahun_Pakai,Metode,Biaya_Pemeliharaan_Tahunan
+Mesin Produksi CNC,Mesin,500000000,50000000,10,4,Garis Lurus,18000000
+Kendaraan Operasional Box,Kendaraan,320000000,40000000,8,6,Saldo Menurun Ganda,28000000
+Server Data Center,IT & Elektronik,180000000,10000000,5,4,Saldo Menurun Ganda,22000000
+Gedung Gudang Utama,Bangunan,1500000000,300000000,20,5,Garis Lurus,25000000
+Forklift Gudang,Alat Berat,240000000,20000000,8,7,Jumlah Angka Tahun,35000000
+Laptop Tim Keuangan,IT & Elektronik,90000000,5000000,4,1,Garis Lurus,2500000
+Generator Listrik 100kVA,Mesin,210000000,15000000,10,9,Garis Lurus,42000000
+AC Sentral Kantor,Peralatan,120000000,10000000,8,3,Jumlah Angka Tahun,6000000
